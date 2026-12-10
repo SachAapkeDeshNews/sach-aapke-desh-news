@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:14:44.285310+00:00",
+  "updated_at": "2026-12-10T17:06:26.645951+00:00",
   "articles": [
     {
       "title": "Download now",
@@ -9,81 +9,95 @@
       "source": "feeds.bbci.co.uk"
     },
     {
-      "title": "US Federal Reserve expected to raise rates as Trump demands a cut - here's what it means",
-      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "description": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "published": "Wed, 09 Dec 2026 15:05:02 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Mother of Henry Nowak's killer refused bail",
-      "link": "https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss",
-      "description": "Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.",
-      "published": "Wed, 09 Dec 2026 15:04:56 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
-      "link": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
-      "description": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.",
-      "published": "Wed, 09 Dec 2026 14:54:20 +0000",
+      "title": "A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.",
+      "link": "https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html",
+      "description": "It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.",
+      "published": "Wed, 09 Dec 2026 22:00:07 +0000",
       "source": "rss.nytimes.com"
     },
     {
-      "title": "Three charged with murder of woman after bus injury",
-      "link": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss",
-      "description": "A 15-year-old appears in court charged with murder after a woman was killed by a piece of concrete.",
-      "published": "Wed, 09 Dec 2026 14:50:32 GMT",
-      "source": "feeds.bbci.co.uk"
+      "title": "The Far Right AfD’s Win in Germany Rattles Europe",
+      "link": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "description": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
+      "published": "Wed, 09 Dec 2026 21:44:43 +0000",
+      "source": "rss.nytimes.com"
     },
     {
-      "title": "Boy, 14, denied mental health support before committing murder",
-      "link": "https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss",
-      "description": "A review finds bodies do not always work as closely as they should in dealing with violent children.",
-      "published": "Wed, 09 Dec 2026 14:39:48 GMT",
-      "source": "feeds.bbci.co.uk"
+      "title": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
+      "link": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+      "description": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.",
+      "published": "Wed, 09 Dec 2026 21:14:57 +0000",
+      "source": "rss.nytimes.com"
     },
     {
-      "title": "Boulder blown up above Rest and Be Thankful road",
-      "link": "https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo?at_medium=RSS&at_campaign=rss",
-      "description": "Bear Scotland carried out the controlled blast after the rock was left in a \"perilous position\" following landslides.",
-      "published": "Wed, 09 Dec 2026 14:31:41 GMT",
-      "source": "feeds.bbci.co.uk"
+      "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
+      "link": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+      "description": "Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.",
+      "published": "Wed, 09 Dec 2026 19:52:30 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+      "description": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
+      "published": "Wed, 09 Dec 2026 19:38:42 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Andrew Tate Faces New Charges of Sex With Minor in Britain",
+      "link": "https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html",
+      "description": "The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said. Mr. Tate is being held in federal detention in Florida and faces extradition.",
+      "published": "Wed, 09 Dec 2026 19:35:10 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+      "description": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
+      "published": "Wed, 09 Dec 2026 19:28:17 +0000",
+      "source": "rss.nytimes.com"
     },
     {
       "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
       "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-      "description": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
-      "published": "Wed, 09 Dec 2026 14:26:59 +0000",
+      "description": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen.",
+      "published": "Wed, 09 Dec 2026 19:27:05 +0000",
       "source": "rss.nytimes.com"
     },
     {
-      "title": "Minister rejects calls to ban new homes on flood-risk land",
-      "link": "https://www.bbc.co.uk/news/articles/cj20q2y6qze5o?at_medium=RSS&at_campaign=rss",
-      "description": "Emma Hardy insists it is possible to build more homes in a way that protects them from flooding.",
-      "published": "Wed, 09 Dec 2026 14:19:12 GMT",
-      "source": "feeds.bbci.co.uk"
+      "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+      "description": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
+      "published": "Wed, 09 Dec 2026 19:20:32 +0000",
+      "source": "rss.nytimes.com"
     },
     {
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-      "description": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-      "published": "Wed, 09 Dec 2026 14:14:29 GMT",
-      "source": "feeds.bbci.co.uk"
+      "title": "Russian Court Sentences American to 10½ Years in Prison on Drug Charge",
+      "link": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
+      "description": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March.",
+      "published": "Wed, 09 Dec 2026 17:46:33 +0000",
+      "source": "rss.nytimes.com"
     },
     {
-      "title": "'Please keep the secrets of  Avengers: Doomsday', directors tell fans",
-      "link": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo?at_medium=RSS&at_campaign=rss",
-      "description": "The Russo brothers ask fans to not to spoil the latest film in the Marvel Cinematic Universe.",
-      "published": "Wed, 09 Dec 2026 14:13:06 GMT",
-      "source": "feeds.bbci.co.uk"
+      "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+      "description": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
+      "published": "Wed, 09 Dec 2026 16:46:34 +0000",
+      "source": "rss.nytimes.com"
     },
     {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu.",
-      "published": "Wed, 09 Dec 2026 14:04:52 GMT",
-      "source": "feeds.bbci.co.uk"
+      "title": "How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop",
+      "link": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html",
+      "description": "More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.",
+      "published": "Wed, 09 Dec 2026 16:00:06 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal",
+      "link": "https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html",
+      "description": "The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.",
+      "published": "Wed, 09 Dec 2026 15:56:48 +0000",
+      "source": "rss.nytimes.com"
     },
     {
       "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
@@ -93,122 +107,10 @@
       "source": "rss.nytimes.com"
     },
     {
-      "title": "Thousands of families to receive £10 a week in Welsh government trial",
-      "link": "https://www.bbc.co.uk/news/articles/c6n90pp09jx0o?at_medium=RSS&at_campaign=rss",
-      "description": "The Welsh government wants to offer the money to the parents of 15,000 children aged under six.",
-      "published": "Wed, 09 Dec 2026 13:53:07 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Man charged with spying on UK Foreign Office staff for Iran",
-      "link": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
-      "description": "It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.",
-      "published": "Wed, 09 Dec 2026 13:50:03 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean",
-      "link": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
-      "description": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
-      "published": "Wed, 09 Dec 2026 13:41:24 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Burnham refuses to rule out options including household levy to fund BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
-      "description": "The prime minister was asked about adding a charge to utility bills or streaming subscriptions, to replace the licence fee.",
-      "published": "Wed, 09 Dec 2026 13:41:20 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
-      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-      "description": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
-      "published": "Wed, 09 Dec 2026 13:38:03 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Concern or defiance? Man City fans' verdict on the club they love",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
-      "description": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
-      "published": "Wed, 09 Dec 2026 13:36:11 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "I'm awake, says British endurance runner injured in Colombia crash",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo?at_medium=RSS&at_campaign=rss",
-      "description": "Mike Humphreys had been in an induced coma after being hit by a motorbike while running the length of South America for charity.",
-      "published": "Wed, 09 Dec 2026 13:25:01 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Aussie star Caslick '100% open' to Red Roses switch",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o?at_medium=RSS&at_campaign=rss",
-      "description": "Charlotte Caslick, an Olympic gold medallist and two-time Sevens player of the year, says she would be interested in switching allegiance from Australia",
-      "published": "Wed, 09 Dec 2026 13:18:52 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Martinez says Birmingham is 'ugly' and like a 'cemetery'",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
-      "description": "Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London.",
-      "published": "Wed, 09 Dec 2026 13:17:52 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "published": "Wed, 09 Dec 2026 13:08:04 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Watch: Riyadh skyscraper hit by Houthi projectile",
-      "link": "https://www.bbc.co.uk/news/videos/cklyeppjgjzlo?at_medium=RSS&at_campaign=rss",
-      "description": "At least 13 people have been injured after one of the tallest skyscrapers in the Saudi capital, Riyadh, was damaged in an attack by Yemen's Houthi movement, authorities say.",
-      "published": "Wed, 09 Dec 2026 13:07:27 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-      "published": "Wed, 09 Dec 2026 12:49:43 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Footballer Christian Eriksen retires months after second collapse on pitch",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
-      "description": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
-      "published": "Wed, 09 Dec 2026 12:31:18 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
       "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
       "description": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
       "published": "Wed, 09 Dec 2026 12:17:18 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
-      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-      "description": "The impromptu announcement of a national holiday underscored the challenges the country faces heading into winter.",
-      "published": "Wed, 09 Dec 2026 12:11:27 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
-      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-      "description": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
-      "published": "Wed, 09 Dec 2026 11:47:26 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
-      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-      "description": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
-      "published": "Wed, 09 Dec 2026 11:45:43 +0000",
       "source": "rss.nytimes.com"
     },
     {
@@ -219,20 +121,6 @@
       "source": "rss.nytimes.com"
     },
     {
-      "title": "PM to hold cross-party talks on social care ahead of review",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
-      "description": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
-      "published": "Wed, 09 Dec 2026 10:55:20 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Boos for Australia captain Cummins as Clayton makes century on debut",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
-      "description": "Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.",
-      "published": "Wed, 09 Dec 2026 10:38:24 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "title": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
       "link": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
       "description": "The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.",
@@ -240,39 +128,11 @@
       "source": "rss.nytimes.com"
     },
     {
-      "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
-      "link": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
-      "description": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
-      "published": "Wed, 09 Dec 2026 10:09:29 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
       "title": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
       "link": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
       "description": "More than a dozen trees at a local Christmas festival in a Canadian town north of Calgary went dark after the bulbs were stolen. Organizers blame the local wildlife.",
-      "published": "Wed, 09 Dec 2026 10:05:18 +0000",
+      "published": "Wed, 09 Dec 2026 10:05:19 +0000",
       "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Burnham's Man City disclosures held up by fears of missing meetings",
-      "link": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
-      "description": "Concerns that some of the PM's dealings with the club were still missing has delayed publication.",
-      "published": "Wed, 09 Dec 2026 08:59:27 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "How Bellingham is building a brand beyond the game",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
-      "description": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?",
-      "published": "Wed, 09 Dec 2026 08:26:17 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "What xG tells us about how well Premier League teams are playing",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss",
-      "description": "Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out.",
-      "published": "Wed, 09 Dec 2026 08:24:05 GMT",
-      "source": "feeds.bbci.co.uk"
     },
     {
       "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
@@ -280,34 +140,6 @@
       "description": "The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.",
       "published": "Wed, 09 Dec 2026 08:23:30 +0000",
       "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Joshua respects Fury but they'll never be friends - Hearn",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o?at_medium=RSS&at_campaign=rss",
-      "description": "In his BBC Sport column, promoter Eddie Hearn discusses Anthony Joshua's emotional training camp, rivalry with Tyson Fury and retirement plans.",
-      "published": "Wed, 09 Dec 2026 08:17:28 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
-      "link": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
-      "description": "Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.",
-      "published": "Wed, 09 Dec 2026 08:11:58 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Weddings at Stonehenge - exciting or disrespectful?",
-      "link": "https://www.bbc.co.uk/news/articles/c85y1rwwv3p0o?at_medium=RSS&at_campaign=rss",
-      "description": "English Heritage will allow couples to book legal civil ceremonies at the site from 1January.",
-      "published": "Wed, 09 Dec 2026 06:43:00 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-      "description": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-      "published": "Wed, 09 Dec 2026 05:54:58 GMT",
-      "source": "feeds.bbci.co.uk"
     },
     {
       "title": "A.I. Encryption Alarm Bells",
@@ -320,35 +152,203 @@
       "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
       "link": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
       "description": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
-      "published": "Wed, 09 Dec 2026 03:38:55 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-      "link": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-      "description": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
-      "published": "Wed, 09 Dec 2026 02:26:45 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-      "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-      "published": "Wed, 09 Dec 2026 00:00:11 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Australian Arrested on Suspicion of Collecting Information for China",
-      "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-      "description": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
-      "published": "Tue, 08 Dec 2026 22:20:37 +0000",
+      "published": "Wed, 09 Dec 2026 03:38:56 +0000",
       "source": "rss.nytimes.com"
     },
     {
       "title": "Kenyan High Court Voids Health Deal With U.S.",
       "link": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
       "description": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
-      "published": "Tue, 08 Dec 2026 22:09:15 +0000",
+      "published": "Tue, 08 Dec 2026 22:09:16 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+      "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+      "description": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service.",
+      "published": "Tue, 08 Dec 2026 20:59:21 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "One Family’s Story, Reported 2,000 Miles Apart",
+      "link": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
+      "description": "A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.",
+      "published": "Tue, 08 Dec 2026 20:40:23 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Sustainable Shopping Tips",
+      "link": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
+      "description": "How to buy greener without breaking your budget.",
+      "published": "Tue, 08 Dec 2026 19:54:36 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+      "description": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
+      "published": "Tue, 08 Dec 2026 19:36:07 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+      "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+      "description": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
+      "published": "Tue, 08 Dec 2026 19:04:59 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+      "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "description": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+      "published": "Tue, 08 Dec 2026 17:18:32 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Why Israel’s Emerging Government Appears Fragile",
+      "link": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+      "description": "Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragile math.",
+      "published": "Tue, 08 Dec 2026 16:04:26 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+      "link": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+      "description": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.",
+      "published": "Tue, 08 Dec 2026 15:32:12 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "In Indonesia, Criticizing the Government Is Getting Dangerous",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+      "description": "In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.",
+      "published": "Tue, 08 Dec 2026 10:02:32 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government",
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+      "description": "Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.",
+      "published": "Thu, 10 Dec 2026 17:02:33 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Lawmaker From Netanyahu’s Party Calls on Him to Resign",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html",
+      "description": "The Likud lawmaker, Nir Barkat, argued that someone other than Benjamin Netanyahu could try to broker a unity government with Gadi Eisenkot.",
+      "published": "Thu, 10 Dec 2026 17:02:31 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Hunt for an Escaped Tiger Transfixes India",
+      "link": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
+      "description": "Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.",
+      "published": "Thu, 10 Dec 2026 16:59:26 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+      "description": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
+      "published": "Thu, 10 Dec 2026 16:58:00 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+      "link": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
+      "description": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.",
+      "published": "Thu, 10 Dec 2026 16:55:10 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Police investigating drugging and sexual assault of 18 women in Scotland",
+      "link": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss",
+      "description": "Three men have been arrested and charged in connection with organised drug-facilitated sexual assault (ODFSA) as part of the investigation.",
+      "published": "Thu, 10 Dec 2026 16:54:24 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
+      "description": "",
+      "published": "Thu, 10 Dec 2026 16:52:36 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "UK life expectancy at highest-ever level but north-south divide widens",
+      "link": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss",
+      "description": "New data says UK women will on average live for 83 years and men 79, although people born in Glasgow and Blackpool are set to have shorter lives.",
+      "published": "Thu, 10 Dec 2026 16:51:19 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+      "description": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
+      "published": "Thu, 10 Dec 2026 16:43:10 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Watch: Moments from a broadcasting careeer spanning decades",
+      "link": "https://www.bbc.co.uk/news/videos/cmr4g7eq1qzdo?at_medium=RSS&at_campaign=rss",
+      "description": "Broadcaster Eamonn Holmes, one of the UK's best-known breakfast and daytime TV presenters over several decades, has died at the age of 67.",
+      "published": "Thu, 10 Dec 2026 16:41:45 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Luigi Mangione must face state murder trial, New York court rules",
+      "link": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
+      "description": "Mangione admitted to killing a health insurance executive in federal court, but his lawyers argue he should not face a second trial for the same murder.",
+      "published": "Thu, 10 Dec 2026 16:40:10 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Sherrock had £36 in 'normal' account and £501,000 in another",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo?at_medium=RSS&at_campaign=rss",
+      "description": "Fallon Sherrock says she had £36 in her \"normal account\" and £501,000 in another after beating Luke Littler in a single-leg challenge.",
+      "published": "Thu, 10 Dec 2026 16:28:06 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Burnham insists Man City records will show he acted 'in the right way'",
+      "link": "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o?at_medium=RSS&at_campaign=rss",
+      "description": "The PM has promised to publish a full list of his meetings with the club when he was Greater Manchester mayor.",
+      "published": "Thu, 10 Dec 2026 16:25:32 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "52 Years After Grandma Made a Christmas Pudding, Her Family Finally Eats It",
+      "link": "https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html",
+      "description": "Prepared in England, the dehydrated Christmas pudding was an heirloom until it was eaten last month at a gathering of relatives. “There was a bit of a tang,” one said.",
+      "published": "Thu, 10 Dec 2026 16:25:24 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+      "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+      "description": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
+      "published": "Thu, 10 Dec 2026 16:15:03 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "What Germany's far-right AfD can do with its new power in east",
+      "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+      "description": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+      "published": "Thu, 10 Dec 2026 16:12:12 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "ChatGPT spots man is suffering a stroke in chat about tech support",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "description": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "published": "Thu, 10 Dec 2026 16:09:02 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Eisenkot compromises on ultra-Orthodox military service in a coalition deal.",
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
+      "description": "",
+      "published": "Thu, 10 Dec 2026 15:50:38 +0000",
       "source": "rss.nytimes.com"
     }
   ]
