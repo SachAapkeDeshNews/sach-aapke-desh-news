@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:50:06.344344+00:00",
+  "updated_at": "2026-12-15T21:57:56.549764+00:00",
   "articles": [
     {
       "title": "Download now",
@@ -7,6 +7,335 @@
       "description": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
       "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "G20 Live Updates: Trump to Answer Questions After Summit Ends",
+      "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "description": "Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.",
+      "published": "Tue, 15 Dec 2026 21:53:45 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Russia and Ukraine Swap Record Number of POWs",
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+      "description": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
+      "published": "Tue, 15 Dec 2026 21:50:06 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "When Disaster Aid Suddenly Stops",
+      "link": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
+      "description": "The Trump administration has halted assistance to Minnesota, and more news.",
+      "published": "Tue, 15 Dec 2026 21:45:47 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+      "description": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+      "published": "Tue, 15 Dec 2026 21:42:55 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+      "description": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
+      "published": "Tue, 15 Dec 2026 21:15:38 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+      "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+      "description": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
+      "published": "Tue, 15 Dec 2026 21:01:20 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Pre-Christmas Tube strikes called off after talks",
+      "link": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
+      "description": "Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.",
+      "published": "Tue, 15 Dec 2026 20:44:32 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Why Modern Wars Last So Long",
+      "link": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+      "description": "Armed conflicts around the world aren’t just multiplying. They’re also lasting longer.",
+      "published": "Tue, 15 Dec 2026 20:34:19 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Hockey and equestrian miss out on automatic 2032 Olympics spots",
+      "link": "https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&at_campaign=rss",
+      "description": "Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.",
+      "published": "Tue, 15 Dec 2026 20:03:29 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+      "description": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
+      "published": "Tue, 15 Dec 2026 19:56:31 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "published": "Tue, 15 Dec 2026 19:32:53 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
+      "link": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+      "description": "King Charles says too many people will feel isolated and lonely at Christmas.",
+      "published": "Tue, 15 Dec 2026 19:11:15 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&at_campaign=rss",
+      "description": "Channel 4 said it was \"conscious of the potential impact\" of the film on sexual abuse victims.",
+      "published": "Tue, 15 Dec 2026 18:51:50 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+      "description": "The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.",
+      "published": "Tue, 15 Dec 2026 18:50:11 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
+      "link": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+      "description": "A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.",
+      "published": "Tue, 15 Dec 2026 18:26:50 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "description": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "published": "Tue, 15 Dec 2026 18:22:58 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Two officers suspended over attacks footage claims",
+      "link": "https://www.bbc.co.uk/news/articles/cqy4j3yvry3mo?at_medium=RSS&at_campaign=rss",
+      "description": "Two constables are being investigated criminally for misconduct in public office, as well as for gross misconduct.",
+      "published": "Tue, 15 Dec 2026 18:22:21 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "published": "Tue, 15 Dec 2026 18:02:43 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Root 'grateful' for grandfather's influence",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss",
+      "description": "England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.",
+      "published": "Tue, 15 Dec 2026 17:43:09 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "description": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+      "published": "Tue, 15 Dec 2026 17:42:03 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Mother of Henry Nowak's killer to be deported on 9 January",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
+      "description": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
+      "published": "Tue, 15 Dec 2026 17:34:50 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+      "link": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+      "description": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
+      "published": "Tue, 15 Dec 2026 17:32:10 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Grooming gang victim 'prosecuted rather than protected', inquiry hears",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss",
+      "description": "A grooming gang victim says she was \"raped more times than she can count\"",
+      "published": "Tue, 15 Dec 2026 17:24:07 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Fan favourite Hood books place in second round",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&at_campaign=rss",
+      "description": "Justin Hood starts his second PDC World Championship campaign with a comfortable 3-1 win over Sweden's Daniel Larsson.",
+      "published": "Tue, 15 Dec 2026 17:14:45 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+      "description": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+      "published": "Tue, 15 Dec 2026 17:00:53 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "published": "Tue, 15 Dec 2026 16:49:01 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "description": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+      "published": "Tue, 15 Dec 2026 16:46:39 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+      "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+      "description": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
+      "published": "Tue, 15 Dec 2026 16:29:07 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy",
+      "link": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html",
+      "description": "Hunger is rising across Cuba as Washington’s nearly year-long fuel blockade makes it harder to find and afford food. As Cuba opens its private sector and imports more food from the U.S., a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs.",
+      "published": "Tue, 15 Dec 2026 16:29:05 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+      "link": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+      "description": "A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.",
+      "published": "Tue, 15 Dec 2026 16:20:26 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Me, Svalbard and the World’s Last Seeds",
+      "link": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
+      "description": "As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.",
+      "published": "Tue, 15 Dec 2026 16:01:43 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "description": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "published": "Tue, 15 Dec 2026 15:14:24 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+      "description": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+      "published": "Tue, 15 Dec 2026 14:48:37 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Car finance compensation scheme axed - how does it affect you?",
+      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "description": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+      "published": "Tue, 15 Dec 2026 14:30:22 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "description": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+      "published": "Tue, 15 Dec 2026 13:59:20 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Fury-Joshua watched by 21m - fewer than Paul-Joshua fight",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&at_campaign=rss",
+      "description": "Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.",
+      "published": "Tue, 15 Dec 2026 13:19:41 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "description": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+      "published": "Tue, 15 Dec 2026 13:07:23 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Clare Balding named as new Desert Island Discs presenter",
+      "link": "https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&at_campaign=rss",
+      "description": "The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.",
+      "published": "Tue, 15 Dec 2026 13:04:13 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+      "description": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+      "published": "Tue, 15 Dec 2026 12:55:52 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Murdered woman was trying to help friend who killed her, sister says",
+      "link": "https://www.bbc.co.uk/news/articles/cm8942yj1lgno?at_medium=RSS&at_campaign=rss",
+      "description": "Delia McInerney knew George Gordon for two decades before he murdered her and stored her in a freezer.",
+      "published": "Tue, 15 Dec 2026 11:36:15 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+      "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+      "description": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
+      "published": "Tue, 15 Dec 2026 10:02:23 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
+      "link": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
+      "description": "Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability waivers?",
+      "published": "Tue, 15 Dec 2026 10:00:52 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
+      "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+      "description": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
+      "published": "Tue, 15 Dec 2026 07:28:17 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "The teen sprinter whose unusual running style went viral",
+      "link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
+      "description": "Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.",
+      "published": "Tue, 15 Dec 2026 06:32:28 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Beijing to Balmoral: Is UK entering a new era with China?",
+      "link": "https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss",
+      "description": "Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.",
+      "published": "Tue, 15 Dec 2026 06:10:48 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Egypt’s Journalists on Trial",
+      "link": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+      "description": "More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.",
+      "published": "Tue, 15 Dec 2026 05:56:39 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "description": "As China bites into European industry, Brussels is racing to keep the continent in business.",
+      "published": "Tue, 15 Dec 2026 00:22:51 +0000",
+      "source": "rss.nytimes.com"
     },
     {
       "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
@@ -20,335 +349,6 @@
       "link": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
       "description": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
       "published": "Sun, 13 Dec 2026 20:17:29 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-      "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-      "description": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
-      "published": "Sun, 13 Dec 2026 20:16:17 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-      "description": "Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
-      "published": "Sun, 13 Dec 2026 20:07:05 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
-      "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
-      "description": "The new prime minister has vowed to repair the country’s internal divisions, but thousands turned out overnight to denounce his government.",
-      "published": "Sun, 13 Dec 2026 19:47:41 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
-      "link": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html",
-      "description": "The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.",
-      "published": "Sun, 13 Dec 2026 14:56:07 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Me, Svalbard and the World’s Last Seeds",
-      "link": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
-      "description": "As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.",
-      "published": "Sun, 13 Dec 2026 12:25:34 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-      "description": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
-      "published": "Sun, 13 Dec 2026 11:03:41 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
-      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
-      "description": "Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.",
-      "published": "Sun, 13 Dec 2026 10:01:04 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
-      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-      "description": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
-      "published": "Sun, 13 Dec 2026 07:06:34 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
-      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
-      "description": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
-      "published": "Sun, 13 Dec 2026 07:05:42 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Canada and India Reach Sweeping Trade Deal",
-      "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-      "description": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
-      "published": "Sat, 12 Dec 2026 23:22:39 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-      "description": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
-      "published": "Sat, 12 Dec 2026 22:37:02 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-      "description": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
-      "published": "Sat, 12 Dec 2026 19:41:31 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Here’s the latest.",
-      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
-      "description": "",
-      "published": "Sat, 12 Dec 2026 18:34:48 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
-      "description": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
-      "published": "Sat, 12 Dec 2026 17:38:54 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Residents described scenes ‘straight out of an American movie.’",
-      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
-      "description": "",
-      "published": "Sat, 12 Dec 2026 16:16:24 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
-      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-      "description": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
-      "published": "Sat, 12 Dec 2026 16:03:04 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
-      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-      "description": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
-      "published": "Sat, 12 Dec 2026 15:46:35 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
-      "description": "Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.",
-      "published": "Sat, 12 Dec 2026 15:32:22 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html",
-      "description": "The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.",
-      "published": "Sat, 12 Dec 2026 14:18:43 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Party Favor",
-      "link": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html",
-      "description": "It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.",
-      "published": "Sat, 12 Dec 2026 11:19:26 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Canada’s National Security Shifts to Meet a Brave New World",
-      "link": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
-      "description": "A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.",
-      "published": "Sat, 12 Dec 2026 11:00:10 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
-      "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-      "description": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
-      "published": "Sat, 12 Dec 2026 10:01:38 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
-      "description": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
-      "published": "Sat, 12 Dec 2026 10:01:33 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
-      "description": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
-      "published": "Sat, 12 Dec 2026 05:01:17 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
-      "description": "An HBO pop-up in Munich was built to promote a new television series and stir holiday magic. Few attendees were enchanted.",
-      "published": "Sat, 12 Dec 2026 05:01:08 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
-      "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
-      "description": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
-      "published": "Sat, 12 Dec 2026 02:13:21 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Deadly Drinks: Who Killed Greta & Arno?",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=DJQwCeiYSg&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_bbc_team=BBC&at_creation=News",
-      "description": "How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.",
-      "published": "Sat, 05 Dec 2026 06:00:00 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Two men guilty of killing teenage girl in row over boy",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&at_campaign=rss",
-      "description": "Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.",
-      "published": "Mon, 14 Dec 2026 17:36:59 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Teenager pleads not guilty in murder of Liang Jie Cai in New York subway attack",
-      "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-      "description": "A judge also ruled that Naizaya Gaddist's case would stay in criminal court rather than family court, where sentencing is less severe.",
-      "published": "Mon, 14 Dec 2026 17:24:28 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Japanese choose 'storm' as nation's word of the year",
-      "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
-      "description": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
-      "published": "Mon, 14 Dec 2026 17:17:00 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
-      "link": "https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
-      "description": "Illia Bilyk told police a Russian speaker recruited him on Telegram and paid him for spraying graffiti.",
-      "published": "Mon, 14 Dec 2026 16:49:10 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
-      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-      "description": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
-      "published": "Mon, 14 Dec 2026 16:39:58 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "'No squeamishness' in grooming gangs inquiry, says chairwoman",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
-      "description": "Baroness Anne Longfield warns that similar abuse is \"still happening now\" as the inquiry holds its first hearing.",
-      "published": "Mon, 14 Dec 2026 16:37:46 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Six-game ban is sad and weird - Springboks' Erasmus",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
-      "description": "South Africa head coach Rassie Erasmus says a six-match ban, which means he will not be involved in Springboks' matchdays until next summer, is \"sad\".",
-      "published": "Mon, 14 Dec 2026 16:25:43 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral",
-      "link": "https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&at_campaign=rss",
-      "description": "The TV presenter passed away on 10 December at the age of 67, after a career spanning decades",
-      "published": "Mon, 14 Dec 2026 16:25:18 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-      "description": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-      "published": "Mon, 14 Dec 2026 16:23:19 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "description": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "published": "Mon, 14 Dec 2026 16:03:02 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Japan’s Leader Seeks to Talk Defense With Trump",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
-      "description": "Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.",
-      "published": "Mon, 14 Dec 2026 15:58:08 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "description": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-      "published": "Mon, 14 Dec 2026 15:57:56 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-      "description": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-      "published": "Mon, 14 Dec 2026 15:57:33 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Marks & Spencer Executive Kathryn Turner Is Britain’s New TikTok Queen of Food",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
-      "description": "Kathryn Turner, a veteran employee of the upmarket British grocer Marks & Spencer, has posted effusively about the company’s latest products. Her rise has coincided with new U.K. restrictions on junk food advertising.",
-      "published": "Mon, 14 Dec 2026 15:56:14 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
-      "description": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
-      "published": "Mon, 14 Dec 2026 15:54:59 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
-      "link": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
-      "description": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.",
-      "published": "Mon, 14 Dec 2026 15:53:19 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Trade wars, real wars and the economics of the G20",
-      "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-      "description": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-      "published": "Mon, 14 Dec 2026 15:44:55 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "No court action over Ann Widdecombe death comments",
-      "link": "https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&at_campaign=rss",
-      "description": "The University of Aberdeen employee was charged over social media comments about the death of the former MP.",
-      "published": "Mon, 14 Dec 2026 15:27:14 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-      "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-      "description": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
-      "published": "Mon, 14 Dec 2026 15:25:22 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Families of Detained Scholars in China Look to Trump",
-      "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-      "description": "President Trump and Xi Jinping will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on seemingly flimsy charges.",
-      "published": "Mon, 14 Dec 2026 15:06:15 +0000",
       "source": "rss.nytimes.com"
     }
   ]
