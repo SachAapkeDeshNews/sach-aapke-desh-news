@@ -1,53 +1,11 @@
 {
-  "updated_at": "2026-12-24T09:07:37.312696+00:00",
+  "updated_at": "2026-12-25T09:18:48.347534+00:00",
   "articles": [
     {
       "title": "Download now",
       "link": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
       "description": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "published": "Wed, 23 Dec 2026 23:54:02 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-      "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-      "description": "Japan has its version of Christmas - with lights, cake and, often, a date",
-      "published": "Wed, 23 Dec 2026 23:00:52 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "The complicated politics of Clint Eastwood",
-      "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-      "published": "Wed, 23 Dec 2026 22:56:45 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
-      "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
-      "description": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
-      "published": "Wed, 23 Dec 2026 22:00:01 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Van Gerwen through but seeds tumble at Ally Pally",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
-      "description": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
-      "published": "Wed, 23 Dec 2026 21:57:25 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "West Brom 'great escape' hero Hoult dies aged 54",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
-      "description": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
-      "published": "Wed, 23 Dec 2026 21:14:42 GMT",
       "source": "feeds.bbci.co.uk"
     },
     {
@@ -58,31 +16,10 @@
       "source": "rss.nytimes.com"
     },
     {
-      "title": "BBC appeals to UN against Iran after being called 'military target'",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
-      "description": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
-      "published": "Wed, 23 Dec 2026 20:17:22 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "description": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-      "published": "Wed, 23 Dec 2026 19:55:03 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "Only eight to go... Ronaldo nears historic landmark with cup final goal",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
-      "description": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
-      "published": "Wed, 23 Dec 2026 19:20:34 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
       "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
       "description": "After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.",
-      "published": "Wed, 23 Dec 2026 19:05:01 +0000",
+      "published": "Wed, 23 Dec 2026 19:05:02 +0000",
       "source": "rss.nytimes.com"
     },
     {
@@ -107,13 +44,6 @@
       "source": "rss.nytimes.com"
     },
     {
-      "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
-      "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
-      "description": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
-      "published": "Wed, 23 Dec 2026 16:56:57 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
       "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
       "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
       "description": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
@@ -126,13 +56,6 @@
       "description": "As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”",
       "published": "Wed, 23 Dec 2026 16:31:44 +0000",
       "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Man jailed after abuse victim signalled stranger",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o?at_medium=RSS&at_campaign=rss",
-      "description": "Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.",
-      "published": "Wed, 23 Dec 2026 16:06:58 GMT",
-      "source": "feeds.bbci.co.uk"
     },
     {
       "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
@@ -191,20 +114,6 @@
       "source": "rss.nytimes.com"
     },
     {
-      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
-      "description": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
-      "published": "Wed, 23 Dec 2026 00:52:55 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "title": "O Come All Ye Faithfuls: How to play The Traitors this Christmas",
-      "link": "https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124?at_medium=RSS&at_campaign=rss",
-      "description": "It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.",
-      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
       "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
       "description": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
@@ -240,13 +149,6 @@
       "source": "rss.nytimes.com"
     },
     {
-      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-      "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-      "description": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-      "published": "Tue, 22 Dec 2026 18:31:08 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
       "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
       "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
       "description": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
@@ -268,24 +170,10 @@
       "source": "rss.nytimes.com"
     },
     {
-      "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
-      "description": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
-      "published": "Tue, 22 Dec 2026 16:21:33 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
       "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
       "link": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
       "description": "The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.",
       "published": "Tue, 22 Dec 2026 15:48:40 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-      "description": "Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
-      "published": "Tue, 22 Dec 2026 14:13:49 +0000",
       "source": "rss.nytimes.com"
     },
     {
@@ -300,13 +188,6 @@
       "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
       "description": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
       "published": "Tue, 22 Dec 2026 13:04:17 +0000",
-      "source": "rss.nytimes.com"
-    },
-    {
-      "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
-      "description": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
-      "published": "Tue, 22 Dec 2026 11:25:32 +0000",
       "source": "rss.nytimes.com"
     },
     {
@@ -338,18 +219,137 @@
       "source": "rss.nytimes.com"
     },
     {
-      "title": "What We Know About Iran’s Military Budget",
-      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-      "description": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-      "published": "Tue, 22 Dec 2026 08:46:47 +0000",
+      "title": "Paul knocked out before farcical KSI confrontation",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+      "description": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+      "published": "Thu, 24 Dec 2026 23:52:31 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Congo river floods kill dozens in Kinshasa",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "published": "Thu, 24 Dec 2026 23:14:26 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "description": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+      "published": "Thu, 24 Dec 2026 23:06:11 +0000",
       "source": "rss.nytimes.com"
     },
     {
-      "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-      "description": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-      "published": "Tue, 22 Dec 2026 08:46:11 +0000",
+      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+      "description": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+      "published": "Thu, 24 Dec 2026 23:02:45 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "description": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "published": "Thu, 24 Dec 2026 22:55:49 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
+      "description": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+      "published": "Thu, 24 Dec 2026 22:41:12 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+      "description": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+      "published": "Thu, 24 Dec 2026 22:28:24 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+      "description": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+      "published": "Thu, 24 Dec 2026 22:27:55 +0000",
       "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Emotional tributes to Glen Hansard at Dublin Christmas Eve busk",
+      "link": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+      "description": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
+      "published": "Thu, 24 Dec 2026 21:31:04 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "published": "Thu, 24 Dec 2026 20:56:02 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "published": "Thu, 24 Dec 2026 20:54:43 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Man, 18, dies after being hit by police car",
+      "link": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss",
+      "description": "The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.",
+      "published": "Thu, 24 Dec 2026 20:20:43 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "published": "Thu, 24 Dec 2026 19:16:27 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "description": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+      "published": "Thu, 24 Dec 2026 18:10:23 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+      "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+      "description": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+      "published": "Thu, 24 Dec 2026 17:44:40 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "The Big Climate Stories You May Have Missed",
+      "link": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
+      "description": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
+      "published": "Thu, 24 Dec 2026 17:27:07 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+      "description": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
+      "published": "Thu, 24 Dec 2026 15:47:46 +0000",
+      "source": "rss.nytimes.com"
+    },
+    {
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+      "description": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "published": "Thu, 24 Dec 2026 13:56:24 GMT",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "title": "Exceptionally mild weather puts century-old record at risk",
+      "link": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
+      "description": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+      "published": "Thu, 24 Dec 2026 13:22:02 GMT",
+      "source": "feeds.bbci.co.uk"
     }
   ]
 }
